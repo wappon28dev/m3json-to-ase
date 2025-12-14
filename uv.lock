@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = "==3.13.7"
+
+[[package]]
+name = "swatch"
+version = "0.4.0"
+source = { git = "https://github.com/nsfmc/swatch#8654edf4f1aeef37d42211ff3fe6a3e9e4325859" }
+
+[[package]]
+name = "swatch-gen"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "swatch" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "swatch", git = "https://github.com/nsfmc/swatch" }]
